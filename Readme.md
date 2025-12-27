@@ -135,6 +135,8 @@ Each invoice returns structured, auditable reasoning:
   ]
 }
 
+---
+
 ## 8️⃣ Confidence & Safety
 Reinforces correct learning
 
@@ -148,7 +150,7 @@ Memory confidence decays if unused
 
 Ensures responsible automation
 
---
+---
 
 ## 9️⃣ Result
 After learning:
