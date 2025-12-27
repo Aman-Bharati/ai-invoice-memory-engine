@@ -1,0 +1,8 @@
+[
+ { "poNumber": "PO-A-050", "vendor": "Supplier GmbH", "lineItems": [{ "sku": "WIDGET-001", "qty": 100 }] },
+ { "poNumber": "PO-A-051", "vendor": "Supplier GmbH", "lineItems": [{ "sku": "WIDGET-002", "qty": 20 }] },
+ { "poNumber": "PO-B-110", "vendor": "Parts AG", "lineItems": [{ "sku": "BOLT-99", "qty": 200 }] },
+ { "poNumber": "PO-B-111", "vendor": "Parts AG", "lineItems": [{ "sku": "NUT-10", "qty": 500 }] },
+ { "poNumber": "PO-C-900", "vendor": "Freight & Co", "lineItems": [{ "sku": "FREIGHT", "qty": 1 }] },
+ { "poNumber": "PO-C-901", "vendor": "Freight & Co", "lineItems": [{ "sku": "FREIGHT", "qty": 1 }] }
+]

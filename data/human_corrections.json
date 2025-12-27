@@ -1,0 +1,52 @@
+[
+ {
+  "invoiceId": "INV-A-001",
+  "vendor": "Supplier GmbH",
+  "corrections": [
+    { "field": "serviceDate", "from": null, "to": "2024-01-01" }
+  ],
+  "finalDecision": "approved"
+ },
+ {
+  "invoiceId": "INV-A-003",
+  "vendor": "Supplier GmbH",
+  "corrections": [
+    { "field": "poNumber", "from": null, "to": "PO-A-051" },
+    { "field": "serviceDate", "from": null, "to": "2024-01-20" }
+  ],
+  "finalDecision": "approved"
+ },
+ {
+  "invoiceId": "INV-B-001",
+  "vendor": "Parts AG",
+  "corrections": [
+    { "field": "grossTotal", "from": 2400, "to": 2380 },
+    { "field": "taxTotal", "from": 400, "to": 380 }
+  ],
+  "finalDecision": "approved"
+ },
+ {
+  "invoiceId": "INV-B-003",
+  "vendor": "Parts AG",
+  "corrections": [
+    { "field": "currency", "from": null, "to": "EUR" }
+  ],
+  "finalDecision": "approved"
+ },
+ {
+  "invoiceId": "INV-C-001",
+  "vendor": "Freight & Co",
+  "corrections": [
+    { "field": "discountTerms", "from": null, "to": "2% Skonto within 10 days" }
+  ],
+  "finalDecision": "approved"
+ },
+ {
+  "invoiceId": "INV-C-002",
+  "vendor": "Freight & Co",
+  "corrections": [
+    { "field": "lineItems[0].sku", "from": null, "to": "FREIGHT" }
+  ],
+  "finalDecision": "approved"
+ }
+]
